@@ -1,0 +1,53 @@
+#coluna-sustentavel{
+    background-image: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0)), url(../images/PescaSustentavel1.jpg);
+}
+
+#coluna-sobrepesca{
+    background-image: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0)), url(../images/Sobrepesca.jpeg);
+}
+
+.coluna-com-fundo{
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: 400px;
+    padding: 2rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: left;
+    align-items: flex-start;
+}
+
+.comparativos-pesca{
+    text-align: right;
+}
+
+.carousel-container-retangular .carousel-item{
+    max-height: 600px;
+    overflow: hidden;
+}
+
+.carousel-container-retangular .carousel-item img {
+    object-fit: cover;
+    width: 100%;
+}
+
+#beneficios{
+    background-image: linear-gradient(rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.3)), url(../images/beneficios.png);
+    background-size: cover;
+    min-height: 350px;
+}
+
+.bg-mar {
+    background-color: #76afdf !important;
+}
+
+.fade-in{
+    opacity: 0; 
+    transform: translateY(30px); 
+    transition: opacity 0.8s ease-out, transform 0.8s ease-out; 
+}
+.fade-in.is-visible {
+    opacity: 1; 
+    transform: translateY(0); 
+}
